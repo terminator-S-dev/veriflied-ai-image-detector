@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.veriflied/image-detector",
+  "title": "Veriflied AI Image Detector",
+  "description": "Check whether an image is AI-generated. Ranked #1 on 4 public benchmarks. Processed in the EU.",
+  "repository": {
+    "url": "https://github.com/terminator-S-dev/veriflied-ai-image-detector",
+    "source": "github"
+  },
+  "version": "1.3.2",
+  "websiteUrl": "https://www.veriflied.ai/en/plugins",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.veriflied.dk/mcp"
+    }
+  ]
+}
